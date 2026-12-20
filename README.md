@@ -6,9 +6,9 @@ Final-year B.Sc. Computer Science student at SPPU (Panchvati College), based in 
 
 ## What I build
 
-- **[ForexPulse](https://github.com/rajmakwana0514/forexpulse)** — a forex market web app built with HTML, CSS, and JavaScript, deployed on GitHub Pages ([live demo](https://rajmakwana0514.github.io/forexpulse/)).
-- **CyberQuant** — my published research work in quantitative risk modelling, including Monte Carlo methods ([paper](https://doi.org/10.5281/zenodo.24376941)).
-- **AEGIS** — a fintech/data project I'm currently building.
+- **[ForexPulse](https://github.com/rajmakwana0514/forexpulse)** — forex market dashboard (HTML/CSS/JavaScript, Frankfurter API) deployed on GitHub Pages ([live demo](https://rajmakwana0514.github.io/forexpulse/)).
+- **[CyberQuant](https://github.com/rajmakwana0514/cyberquant)** — Monte Carlo cyber-risk quantification: CVE/CVSS input to Expected Annual Loss and 95% VaR (Python/NumPy; demo run on synthetic data: mean EAL ≈ Rs 110 lakh, VaR95 ≈ Rs 268.5 lakh). Built for SIH 2026; published paper below.
+- **[AEGIS](https://github.com/rajmakwana0514/aegis)** — transaction anomaly detection with Isolation Forest and tiered risk scoring (Python/scikit-learn; synthetic demo: 40/40 injected anomalies caught, 1 false positive in 2,040 records).
 
 ## Published
 
